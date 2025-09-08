@@ -1,3 +1,7 @@
 body {
     background-color: aquamarine;
 }
+p {
+    color:darkblue;
+    font-size: 24px;
+}
