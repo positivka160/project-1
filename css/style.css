@@ -11,3 +11,8 @@ p {
     border:2px solid darkblue;
     width: 300px;
 }
+hr {
+    width: 50%;
+    size: 2px;
+    color:blue;
+}
